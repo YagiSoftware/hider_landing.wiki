@@ -1,0 +1,1 @@
+Using placeholder shipping method to hide all payment methods
