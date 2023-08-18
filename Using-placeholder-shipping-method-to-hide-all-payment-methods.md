@@ -35,7 +35,8 @@ By default, Shopify will show "This store isn't accepting payment right now, ple
 
 <img width="930" alt="translate1" src="https://github.com/YagiSoftware/hider_landing/assets/3954625/2796bb30-2fda-4eaa-a50b-7ba32367da56">
 
-<img width="941" alt="translate2" src="https://github.com/YagiSoftware/hider_landing/assets/3954625/a80f4683-ebe4-4071-836d-8890e5c5723c">
+<img width="941" alt="change" src="https://github.com/YagiSoftware/hider_landing/assets/3954625/8bc46703-ec76-4c54-9d82-0afb91cf0b8b">
+
 
 <img width="650" alt="translate3" src="https://github.com/YagiSoftware/hider_landing/assets/3954625/ec5c0458-36e4-41b4-90b6-503f2abe7635">
 
