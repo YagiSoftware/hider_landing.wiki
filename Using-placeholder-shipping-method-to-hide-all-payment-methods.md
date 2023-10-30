@@ -28,7 +28,7 @@ Then the app will automatically make this placeholder shipping rate as the first
 
 When the placeholder shipping rate is selected, the app will remove all payment methods, stopping the customer from completing order.
 
-Demo video : [https://youtu.be/ZHzl4bdHJ1k](https://youtu.be/ZHzl4bdHJ1k)
+Demo video : [https://www.youtube.com/watch?v=a5vSHIToVQI](https://www.youtube.com/watch?v=a5vSHIToVQI)
 
 
 By default, Shopify will show "This store isn't accepting payment right now, please come back later" error message when there is no available payment methods, you can change this text to something like "Please select a shipping method" to notify customer to select a shipping method.
